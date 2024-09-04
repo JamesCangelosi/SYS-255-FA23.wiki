@@ -1,0 +1,1 @@
+Welcome to my tech journal for SYS-255-03!
